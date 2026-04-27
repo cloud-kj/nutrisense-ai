@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriSense AI | Smart Food Choice Assistant</title>
+    <meta name="description" content="NutriSense AI is an AI-powered nutritional assistant helping you make smarter, healthier food choices.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+    <div class="background-elements">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+    
+    <div class="app-container">
+        <header class="app-header">
+            <h1 class="gradient-text title">NutriSense AI</h1>
+            <p class="subtitle">Your personalized, AI-powered nutritional assistant.</p>
+        </header>
+
+        <main class="main-content">
+            <!-- Meal Input Section -->
+            <section class="glass-panel section-meal-log">
+                <div class="panel-header">
+                    <h2>Log a Meal</h2>
+                    <span class="icon">🥗</span>
+                </div>
+                <form id="mealForm" class="meal-form">
+                    <div class="input-group">
+                        <label for="mealItems">What did you eat?</label>
+                        <textarea id="mealItems" placeholder="e.g., A large bowl of oatmeal with fresh berries and almonds, plus a black coffee." required></textarea>
+                    </div>
+                    <button type="submit" class="btn primary-btn pulse-on-hover">
+                        <span>Analyze Meal</span>
+                        <div class="loader hidden" id="mealLoader"></div>
+                    </button>
+                </form>
+                <div id="mealResult" class="result-container hidden"></div>
+            </section>
+
+            <!-- Healthy Alternative Suggestion Section -->
+            <section class="glass-panel section-suggestion">
+                <div class="panel-header">
+                    <h2>Get Alternatives</h2>
+                    <span class="icon">💡</span>
+                </div>
+                <form id="suggestionForm" class="suggestion-form">
+                    <div class="input-group">
+                        <label for="cravingItem">What are you craving?</label>
+                        <input type="text" id="cravingItem" placeholder="e.g., A double cheeseburger and fries" required>
+                    </div>
+                    <button type="submit" class="btn secondary-btn hover-glow">
+                        <span>Find Healthier Swap</span>
+                        <div class="loader hidden" id="suggestionLoader"></div>
+                    </button>
+                </form>
+                <div id="suggestionResult" class="result-container hidden"></div>
+            </section>
+        </main>
+        
+        <footer class="app-footer">
+            <p>&copy; <span id="year"></span> NutriSense AI - Built with ✨ AI</p>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
